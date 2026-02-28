@@ -1,12 +1,12 @@
-# claude-plugins
+# fov-marketplace
 
 FacetOfVerity plugin directory for Claude Code.
 
 ## Quick Start
 
 ```
-/plugin marketplace add FacetOfVerity/claude-plugins
-/plugin install <plugin-name>@claude-plugins
+/plugin marketplace add FacetOfVerity/fov-marketplace
+/plugin install <plugin-name>@fov-marketplace
 ```
 
 ## Available Plugins
