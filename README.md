@@ -1,12 +1,12 @@
-# fov-marketplace
+# skills-marketplace
 
 FacetOfVerity plugin directory for Claude Code.
 
 ## Quick Start
 
 ```
-/plugin marketplace add FacetOfVerity/fov-marketplace
-/plugin install <plugin-name>@fov-marketplace
+/plugin marketplace add FacetOfVerity/skills-marketplace
+/plugin install <plugin-name>@skills-marketplace
 ```
 
 ## Available Plugins
