@@ -1,0 +1,35 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-plugins",
+  "description": "FacetOfVerity plugin directory for Claude Code",
+  "owner": {
+    "name": "FacetOfVerity",
+    "url": "https://github.com/FacetOfVerity"
+  },
+  "plugins": [
+    {
+      "name": "plan-to-adr-workflow",
+      "description": "Structured development planning with ADR support. Create plans from discussions, execute them, archive to ADRs.",
+      "version": "1.0.0",
+      "author": { "name": "FacetOfVerity" },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FacetOfVerity/plan-to-adr-workflow.git"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/FacetOfVerity/plan-to-adr-workflow"
+    },
+    {
+      "name": "v-to-ralph",
+      "description": "V-Model implementation pipeline: design architecture with BDD acceptance criteria, then execute via Ralph Loop with GS-TDD.",
+      "version": "1.0.0",
+      "author": { "name": "FacetOfVerity" },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FacetOfVerity/v-to-ralph.git"
+      },
+      "category": "development",
+      "homepage": "https://github.com/FacetOfVerity/v-to-ralph"
+    }
+  ]
+}
